@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nova — Gallery</title>
+  <title>NOVA — Gallery</title>
   <style>
     :root {
       --ink: #11110f;
@@ -37,9 +37,11 @@
     }
 
     .logo {
+      color: inherit;
       font-size: 28px;
       font-weight: 900;
       letter-spacing: -2px;
+      text-decoration: none;
     }
 
     .nav-links {
@@ -55,7 +57,8 @@
       text-decoration: none;
     }
 
-    .nav-links a:hover { text-decoration: underline; }
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] { text-decoration: underline; }
 
     .contact {
       padding: 12px 18px;
@@ -315,7 +318,8 @@
 
     @media (max-width: 800px) {
       nav { height: 72px; }
-      .nav-links a:not(.contact) { display: none; }
+      .nav-links { gap: 12px; font-size: 12px; }
+      .contact { padding: 9px 11px; }
       main { min-height: calc(100vh - 72px); }
       .gallery-head {
         grid-template-columns: 1fr;
@@ -335,7 +339,8 @@
 
     @media (max-width: 520px) {
       .logo { font-size: 24px; }
-      .contact { padding: 9px 12px; }
+      .nav-links { gap: 8px; font-size: 11px; }
+      .contact { padding: 8px 9px; }
       .gallery { grid-template-columns: 1fr; }
       .card,
       .card:nth-child(1),
@@ -345,12 +350,11 @@
 </head>
 <body>
   <nav>
-    <div class="logo">NOVA®</div>
+    <a class="logo" href="index.html">NOVA®</a>
     <div class="nav-links">
       <a href="index.html">Home</a>
-      <a href="#work">Work</a>
-      <a href="#studio">Studio</a>
-      <a href="#journal">Journal</a>
+      <a href="gallery.html#work" aria-current="page">Gallery</a>
+      <a href="about.html">About</a>
       <a class="contact" href="mailto:hello@nova.studio">Let's talk</a>
     </div>
   </nav>

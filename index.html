@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nova — Home</title>
+  <title>NOVA — Home</title>
   <style>
     :root {
       --ink: #11110f;
@@ -32,9 +32,11 @@
     }
 
     .logo {
+      color: inherit;
       font-size: 28px;
       font-weight: 900;
       letter-spacing: -2px;
+      text-decoration: none;
     }
 
     .nav-links {
@@ -50,7 +52,8 @@
       text-decoration: none;
     }
 
-    .nav-links a:hover { text-decoration: underline; }
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] { text-decoration: underline; }
 
     .contact {
       padding: 12px 18px;
@@ -181,7 +184,8 @@
 
     @media (max-width: 800px) {
       nav { height: 72px; }
-      .nav-links a:not(.contact) { display: none; }
+      .nav-links { gap: 12px; font-size: 12px; }
+      .contact { padding: 9px 11px; }
       main { grid-template-columns: 1fr; }
       .hero {
         min-height: 520px;
@@ -191,17 +195,21 @@
       h1 { font-size: clamp(58px, 18vw, 92px); }
       .visual { min-height: 420px; }
     }
+
+    @media (max-width: 520px) {
+      .logo { font-size: 24px; }
+      .nav-links { gap: 8px; font-size: 11px; }
+      .contact { padding: 8px 9px; }
+    }
   </style>
 </head>
 <body>
   <nav>
-    <div class="logo">NOVA®</div>
+    <a class="logo" href="index.html">NOVA®</a>
     <div class="nav-links">
-      <a href="#work">Work</a>
-      <a href="about.html">Studio</a>
-      <a href="gallery.html">Work</a>
-      <a href="#studio">Studio</a>
-      <a href="#journal">Journal</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="gallery.html#work">Gallery</a>
+      <a href="about.html">About</a>
       <a class="contact" href="mailto:hello@nova.studio">Let's talk</a>
     </div>
   </nav>
@@ -211,7 +219,7 @@
       <h1>Make <span>some noise.</span></h1>
       <div class="hero-footer">
         <p>NOVA is an independent creative studio building identities and digital experiences for people changing things.</p>
-        <a class="arrow" href="gallery.html" aria-label="View our work">↘</a>
+        <a class="arrow" href="gallery.html#work" aria-label="View gallery">↘</a>
       </div>
     </section>
 
