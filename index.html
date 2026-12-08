@@ -6,8 +6,8 @@
   <title>Nova — Home</title>
   <style>
     :root {
-      --ink: #101010;
-      --paper: #f7f3ea;
+      --ink: #11110f;
+      --paper: #f4f0e7;
       --lime: #d9ff43;
       --orange: #ff7043;
     }
@@ -39,6 +39,7 @@
 
     .nav-links {
       display: flex;
+      align-items: center;
       gap: 28px;
       font-size: 14px;
       font-weight: 700;
@@ -110,9 +111,9 @@
       border: 2px solid var(--ink);
       border-radius: 50%;
       background: var(--orange);
+      color: var(--ink);
       font-size: 38px;
       text-decoration: none;
-      color: var(--ink);
       transition: transform .2s;
     }
 
@@ -124,7 +125,7 @@
       min-height: 520px;
       background:
         radial-gradient(circle at 83% 18%, var(--lime) 0 3.5%, transparent 3.8%),
-        repeating-linear-gradient(0deg, transparent 0 39px, rgba(16,16,16,.18) 40px 41px),
+        repeating-linear-gradient(0deg, transparent 0 39px, rgba(17,17,15,.18) 40px 41px),
         var(--orange);
     }
 
@@ -196,7 +197,7 @@
   <nav>
     <div class="logo">NOVA®</div>
     <div class="nav-links">
-      <a href="#work">Work</a>
+      <a href="gallery.html">Work</a>
       <a href="#studio">Studio</a>
       <a href="#journal">Journal</a>
       <a class="contact" href="mailto:hello@nova.studio">Let's talk</a>
@@ -208,11 +209,11 @@
       <h1>Make <span>some noise.</span></h1>
       <div class="hero-footer">
         <p>NOVA is an independent creative studio building identities and digital experiences for people changing things.</p>
-        <a class="arrow" href="#work" aria-label="View our work">↘</a>
+        <a class="arrow" href="gallery.html" aria-label="View our work">↘</a>
       </div>
     </section>
 
-    <section class="visual" id="work" aria-label="Featured abstract artwork">
+    <section class="visual" aria-label="Featured abstract artwork">
       <div class="sun"></div>
       <div class="tag">New identity · 2025</div>
     </section>
